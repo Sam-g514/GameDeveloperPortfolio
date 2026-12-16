@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+
+    <link rel="StyleSheet" href="CSS_files/StyleSheetGame.css">
+    <!--link to javascript file-->
+    <script src="JavaScript_files/WebGame.js" defer></script>
+</head>
+
+<body>
+    <header class="header-display">  
+        <!--Custome design-->
+        <div class="header-design">
+
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-slash">/</span>
+            <span class="logo-bracket">&gt;</span>
+
+        </div>  
+        <!--Professional Title-->
+        <section class="header-brand">
+            <div>
+                <h1>Samantha Goguen</h3>
+            </div>
+
+            <div>
+                <h3>Junior Game Developer</h5>
+            </div>
+
+        </section>
+
+        <!--Nav Bar-->
+        <nav class="navbar">
+
+            <div><a href="HomePage.html">Home</a></div>
+
+            <div><a href="AboutMe.html">About</a></div>
+
+            <div><a href="MySkills.html">Skills</a></div>
+
+            <div><a href="MyProjects.html">Projects</a></div>
+
+            <div><a href="WebGame.html">Game</a></div>
+
+            <div><a href="ContactMe.html">Contact</a></div>
+
+        </nav>
+
+    </header>
+
+    <main class="game-container">
+        <!--Game Title-->
+        <div class="game-header">
+            <h1>Guess the Word</h1>
+            <div>
+                <details>
+                    <summary>Instructions</summary>
+                    <h3>Objective</h3>
+                    <p>Guess the secret word before you run out of lives!</p>
+                    <h3>Rules:</h3>
+                    <ul>
+                        <li><b>Pick a Letter:</b> click a letter on the screen</li>
+                        <li><b>Correct Guess:</b>If the letter is in the word, it will
+                                appear in its correct blank space(s).
+                        </li>
+                        <li><b>Wrong Guess:</b>If the letter isn't in the word,
+                                you lose one life
+                        </li>
+                        <li><b>Win Or Lose:</b>The word will be revealed</li>
+                    </ul>
+                </details>
+            </div>
+        </div>
+
+        <!--Game information-->
+        <div class="game-information">
+            <p>Category: <span id="category">...</span></p>
+            <p><span id="score">START THE GUESSING!!</span></p>
+        </div>
+
+        <!--Lives-->
+        <div class="lives-container">
+            <h3>Remaining Lives</h3>
+            <div id="lives">
+            ❤️ ❤️ ❤️ ❤️ ❤️ ❤️
+            </div>
+        </div>
+
+        <!--Hidden Word-->
+        <div id="word-display" class="word-display">
+            _ _ _ _
+        </div>
+
+        <!--user KeyBoard-->
+        <div id="keyboard" class="keyboard">
+        
+        </div>
+
+        <!--New game button-->
+        <button id="button-newGame">NEW GAME</button>
+    </main>
+    
+</body>
+</html>

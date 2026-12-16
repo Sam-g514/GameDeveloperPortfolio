@@ -1,0 +1,499 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+    /* ========================================
+        FONT
+    ======================================== */
+
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(circle,
+    rgba(168, 121, 255, 1) 0%,
+     rgba(85, 221, 224, 1) 100%)1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-purple);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-cyan);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-yellow);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-yellow);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-cyan);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-purple);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-orange);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1024px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+/* =========================================================
+   GAME SECTION
+   ========================================================= */
+/* =================================
+   HANGMAN GAME - RETRO ARCADE THEME
+================================= */
+
+.game-container {
+    max-width: 900px;
+    width: 90%;
+    margin: 50px auto;
+    padding: 35px;
+
+    background: #29253F;
+    border: 2px solid #A879FF;
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(168, 121, 255, 0.2);
+
+    color: #F0EAF5;
+    text-align: center;
+}
+
+/* GAME HEADER */
+
+.game-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #55DDE0;
+}
+
+.game-header h1 {
+    color: #F16B9A;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(241, 107, 154, 0.5);
+    margin-bottom: 15px;
+}
+
+/* INSTRUCTIONS */
+
+.game-header details {
+    display: inline-block;
+    text-align: left;
+    background: #3B3452;
+    padding: 12px 18px;
+    border-radius: 8px;
+    border: 1px solid #55DDE0;
+    max-width: 100%;
+}
+
+.game-header summary {
+    color: #55DDE0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.game-header details h3 {
+    color: #FFE066;
+    margin-top: 15px;
+}
+
+.game-header details p,
+.game-header details li {
+    color: #F0EAF5;
+    line-height: 1.6;
+}
+
+/* GAME INFORMATION */
+
+.game-information {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin: 25px 0;
+    padding: 15px;
+
+    background: #3B3452;
+    border-radius: 10px;
+}
+
+.game-information p {
+    color: #B8B1C9;
+    font-weight: bold;
+}
+
+.game-information span {
+    color: #FFE066;
+    margin-left: 8px;
+}
+
+/* LIVES */
+
+.game-container > div h3 {
+    color: #FFA45B;
+    margin-bottom: 12px;
+}
+
+#lives {
+    font-size: 1.8rem;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+
+/* WORD DISPLAY */
+
+.word-display {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin: 35px 0;
+    padding: 25px 15px;
+
+    background: #19182B;
+    border: 1px solid #A879FF;
+    border-radius: 10px;
+
+    color: #55DDE0;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+
+    text-shadow: 0 0 8px rgba(85, 221, 224, 0.5);
+}
+
+/* REVEALED WORD AFTER LOSING */
+
+.word-display span {
+    font-weight: bold;
+    text-shadow: 0 0 8px currentColor;
+}
+
+/* KEYBOARD */
+
+.keyboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    margin: 30px auto;
+    max-width: 650px;
+}
+
+.letter-button {
+    width: 45px;
+    height: 45px;
+
+    background: #3B3452;
+    color: #F0EAF5;
+
+    border: 1px solid #A879FF;
+    border-radius: 8px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.letter-button:hover:not(:disabled) {
+    background: #A879FF;
+    color: #19182B;
+    box-shadow: 0 0 12px rgba(168, 121, 255, 0.7);
+    transform: translateY(-3px);
+}
+
+.letter-button:disabled {
+    background: #19182B;
+    color: #777187;
+    border-color: #514968;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* NEW GAME BUTTON */
+
+#button-newGame {
+    margin-top: 20px;
+    padding: 14px 35px;
+
+    background: #F16B9A;
+    color: #19182B;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#button-newGame:hover {
+    background: #FFA45B;
+    box-shadow: 0 0 15px rgba(255, 164, 91, 0.6);
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .game-container {
+        width: 95%;
+        padding: 20px 12px;
+    }
+
+    .game-header h1 {
+        font-size: 2rem;
+    }
+
+    .letter-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .word-display {
+        font-size: 1.5rem;
+        gap: 8px;
+    }
+
+    #lives {
+        font-size: 1.4rem;
+    }
+
+}

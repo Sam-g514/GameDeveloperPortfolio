@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+
+    <link rel="StyleSheet" href="CSS_files/StyleSheetMySkills.css">
+    <!--link to javascript file-->
+    <script src="JavaScript_files/MySkills.js" defer></script>
+</head>
+
+<body>
+    <header class="header-display">  
+        <!--Custome design-->
+        <div class="header-design">
+
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-slash">/</span>
+            <span class="logo-bracket">&gt;</span>
+
+        </div>  
+        <!--Professional Title-->
+        <section class="header-brand">
+            <div>
+                <h1>Samantha Goguen</h3>
+            </div>
+
+            <div>
+                <h3>Junior Game Developer</h5>
+            </div>
+
+        </section>
+
+        <!--Nav Bar-->
+        <nav class="navbar">
+
+            <div><a href="HomePage.html">Home</a></div>
+
+            <div><a href="AboutMe.html">About</a></div>
+
+            <div><a href="MySkills.html">Skills</a></div>
+
+            <div><a href="MyProjects.html">Projects</a></div>
+
+            <div><a href="WebGame.html">Game</a></div>
+
+            <div><a href="ContactMe.html">Contact</a></div>
+
+        </nav>
+
+    </header>
+    
+<!--Main Skills Content-->
+<main class="skills-container">
+
+    <!--Page Introduction-->
+    <section class="skills-intro">
+        <h2>My Skills</h2>
+        <p>
+            A collection of technologies, programming concepts, and tools
+            that I use throughout my development journey.
+        </p>
+    </section>
+
+
+    <!--Category Filters-->
+    <section class="skills-filters">
+
+        <button class="filter-button active" data-filter="all">All Skills</button>
+        <button class="filter-button" data-filter="frontend">Front-End</button>
+        <button class="filter-button" data-filter="programming">Programming</button>
+        <button class="filter-button" data-filter="gamedev">Game Development</button>
+        <button class="filter-button" data-filter="tools">Development Tools</button>
+
+    </section>
+
+
+    <!--Skills Content-->
+    <section class="skills-content">
+
+        <!--CATEGORY A: FRONT-END DEVELOPMENT-->
+        <section class="skill-category" data-category="frontend">
+
+            <div class="category-heading">
+                <h2>Front-End Development</h2>
+                <p>Building and designing interactive webpages.</p>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card">
+                    <h3>HTML</h3>
+                    <p class="skill-summary">Creating structured and semantic webpage content.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Used to organize webpage content through elements such as headings, paragraphs, forms, and sections.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>CSS</h3>
+                    <p class="skill-summary">Styling webpages and creating visual layouts.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Used to style webpage elements, create layouts, apply colours, and improve visual presentation.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>JavaScript</h3>
+                    <p class="skill-summary">Adding functionality and interactivity to webpages.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Used to handle events, manipulate webpage content, validate forms, and create interactive features.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Responsive Design</h3>
+                    <p class="skill-summary">Creating webpages that adapt to different screen sizes.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Uses flexible layouts and CSS media queries to make websites accessible on different devices.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!--CATEGORY B: PROGRAMMING CONCEPTS-->
+        <section class="skill-category" data-category="programming">
+
+            <div class="category-heading">
+                <h2>Programming Concepts</h2>
+                <p>Fundamental concepts used in software development.</p>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card">
+                    <h3>Variables and Data Types</h3>
+                    <p class="skill-summary">Storing and managing information in a program.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Understanding how to declare variables and work with different types of data.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Conditional Statements</h3>
+                    <p class="skill-summary">Controlling program behaviour through decisions.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Using if, else, and other conditional statements to execute code based on conditions.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Loops</h3>
+                    <p class="skill-summary">Repeating instructions efficiently.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Using loops to repeat operations and process collections of information.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Functions</h3>
+                    <p class="skill-summary">Organizing code into reusable blocks.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Creating reusable functions that accept parameters and return results.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Arrays</h3>
+                    <p class="skill-summary">Organizing and managing collections of data.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Storing, accessing, and modifying multiple values using arrays.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Objects</h3>
+                    <p class="skill-summary">Representing information through properties and methods.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Creating and manipulating objects to organize related data and functionality.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Classes and Constructors</h3>
+                    <p class="skill-summary">Creating reusable object structures.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Using classes and constructors to create objects with shared properties and methods.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Inheritance</h3>
+                    <p class="skill-summary">Reusing and extending existing classes.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Extending existing classes to inherit properties and methods.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Static Methods</h3>
+                    <p class="skill-summary">Creating methods associated with a class.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Creating methods that belong to a class rather than individual instances.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>DOM Manipulation</h3>
+                    <p class="skill-summary">Interacting with webpage elements using JavaScript.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Accessing, modifying, and updating HTML elements through the Document Object Model.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!--CATEGORY C: GAME DEVELOPMENT & VERSION CONTROL-->
+        <section class="skill-category" data-category="gamedev">
+
+            <div class="category-heading">
+                <h2>Game Development & Version Control</h2>
+                <p>Tools and technologies used in game development.</p>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card">
+                    <h3>Unreal Engine 5</h3>
+                    <p class="skill-summary">Developing games using Unreal Engine.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Creating game mechanics, working with Blueprints, designing environments, and implementing gameplay systems.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Unity</h3>
+                    <p class="skill-summary">Developing interactive experiences using Unity.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Working with the Unity game engine to develop interactive game experiences.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Aseprite</h3>
+                    <p class="skill-summary">Creating and editing pixel art.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Creating pixel art, sprites, and visual assets for games.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!--CATEGORY D: DEVELOPMENT TOOLS-->
+        <section class="skill-category" data-category="tools">
+
+            <div class="category-heading">
+                <h2>Development Tools</h2>
+                <p>Software and platforms used during development.</p>
+            </div>
+
+            <div class="skill-grid">
+
+                <article class="skill-card">
+                    <h3>Visual Studio Code</h3>
+                    <p class="skill-summary">Writing and managing source code.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Using a code editor to write, organize, and debug programming projects.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Browser Developer Tools</h3>
+                    <p class="skill-summary">Inspecting and debugging webpages.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Inspecting HTML and CSS, monitoring errors, and debugging JavaScript in the browser.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>GitHub</h3>
+                    <p class="skill-summary">Managing and sharing programming projects.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Storing projects in repositories and sharing code with others.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>GitHub Pages</h3>
+                    <p class="skill-summary">Publishing websites online.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Hosting and publishing static websites through GitHub repositories.</p>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <h3>Perforce</h3>
+                    <p class="skill-summary">Version control and team collaboration.</p>
+                    <button class="skill-details-button" type="button">Learn More +</button>
+                    <div class="skill-details">
+                        <p>Managing project files, submitting changes, and collaborating with teammates through version control.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </section>
+
+</main>
+
+</body>
+</html>

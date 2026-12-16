@@ -1,0 +1,988 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+/* =========================================================
+   fonts
+   ========================================================= */
+   .silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.silkscreen-bold {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(circle,
+    rgba(85, 221, 224, 1) 0%,
+     rgba(143, 227, 136, 1) 100%)1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-green);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-cyan);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-pink);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-pink);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-cyan);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-green);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-cyan);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1032px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+/* =========================================================
+   ABOUT ME PAGE
+   ========================================================= */
+   .about-display{
+    display: grid;
+    grid-template-columns: 3fr 1.5fr;
+
+    align-items: start;
+    justify-content: start;
+
+    gap: 15px;
+    margin-top: 15px;
+   }
+   .info-section{
+    margin-left: 15px;
+    padding: 10px;
+
+    justify-content: start;
+   }
+    .info-title {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+
+    min-height: 190px;
+    padding: 15px 25px;
+
+    background: var(--panel);
+
+    border: 3px solid transparent;
+
+    background:
+    linear-gradient(var(--panel), var(--panel)) padding-box,
+    radial-gradient(circle,
+        rgba(85, 221, 224, 1) 0%,
+        rgba(143, 227, 136, 1) 100%
+    ) border-box;
+
+    border-radius: 15px;
+
+    animation: gentleFloat 4s ease-in-out infinite;
+    }
+
+    .info-title::before {
+    content: "PLAYER 01";
+
+    position: absolute;
+    top: -12px;
+    left: 20px;
+
+    padding: 3px 12px;
+
+    background: var(--background);
+    color: var(--arcade-green);
+
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+    }
+
+   .info-title-text{
+    text-align: start;
+    font-size: x-large;
+   }
+   .title-decoration{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   #title1{
+    padding-left: 100px ;
+    margin-top: 10px;
+    margin-bottom: 0px;
+
+    color: var(--arcade-cyan);
+   }
+   #title2{
+    padding-left: 300px;
+    margin-top: 0px;
+
+    color: var(--arcade-cyan);
+   }
+   #decoration{
+    color: var(--arcade-green);
+    font-size: 500%;
+   }
+   .info-content{
+    margin-top: 15px;
+    padding: 10px;
+   }
+
+   /*tab section*/
+   .tabs{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+
+    gap: 2px;
+
+   }
+   .tab-button{
+    border-radius: 20px 20px 0px 0px;
+    padding: 8px;
+
+    border: 2px solid var(--arcade-green);
+    border-bottom: none;
+    background-color: var(--panel);
+    font-size: large;
+    color: var(--arcade-cyan);
+   }
+   .tab-button:hover{
+    background-color: var(--panel-light);
+
+    border-color: var(--arcade-cyan);
+   }
+   .tab-button.active{
+    border-style: dashed;
+    border-bottom: none;
+   }
+   .tab-panels {
+    display: grid;
+    }
+    .tabContent {
+    display: block;
+    grid-area: 1 / 1;
+    box-sizing: border-box;
+
+    max-height: 0;
+    overflow: hidden;
+
+    padding: 0 15px;
+    margin: 0;
+
+    border: 0 solid transparent;
+    border-radius: 0 0 20px 20px;
+
+    background:
+        linear-gradient(var(--panel), var(--panel)) padding-box,
+        radial-gradient(circle,
+            rgba(85, 221, 224, 1) 0%,
+            rgba(143, 227, 136, 1) 100%
+        ) border-box;
+
+    opacity: 0;
+    }
+    .class-blue{
+        color: var(--arcade-cyan);
+    }
+    .tabContent.active {
+    border-width: 3px;
+    animation: tabSlideDown 0.5s ease forwards;
+    }
+    .tech-tab{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        justify-content: center;
+        align-items: center;
+    }
+    .content-left, .content-right{
+        padding: 10px;
+    }
+/*Attribute Section*/
+.attribute-section{
+    background-color: var(--panel);
+
+    padding: 10px;
+    margin-top: 10px;
+    
+    border-radius: 15px;
+    border: 3px solid transparent;
+    background:
+        linear-gradient(var(--panel), var(--panel)) padding-box,
+        radial-gradient(circle,
+            rgba(85, 221, 224, 1) 0%,
+            rgba(143, 227, 136, 1) 100%
+        ) border-box;
+
+}
+.display-attributes{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+
+    margin: 15px;
+    gap: 8px;
+}
+.attribute-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    justify-content: center;
+    align-items: center;
+
+    background-color: var(--panel-light);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+
+    animation: borderPulse 3s ease-in-out infinite;
+
+    padding: 8px;
+
+    
+}
+.attribute-box h4{
+    padding-left: 20px
+}
+.attribute-box span{
+    height: 90px;
+    width: 160px;
+}
+.attribute-box span > img{
+    height: 90px;
+    width: 160px;
+}
+
+   /* Profile section*/
+    .profile-section{
+    background-color: var(--panel);
+
+    border-color: var(--border);
+    border-radius: 15px;
+
+    padding: 10px;
+    margin-top: 15px;
+    position: relative;
+
+    text-align: center;
+
+    border: 3px solid transparent;
+    background:
+        linear-gradient(var(--panel), var(--panel)) padding-box,
+        radial-gradient(circle,
+            rgba(85, 221, 224, 1) 0%,
+            rgba(143, 227, 136, 1) 100%
+        ) border-box;
+   }
+    .profile-section::before {
+    content: "PLAYER 01 // CHARACTER DATA";
+
+    position: absolute;
+    top: -12px;
+    left: 20px;
+
+    padding: 3px 12px;
+
+    background: var(--background);
+    color: var(--arcade-green);
+
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+
+    z-index: 1;
+    }
+   .profile-image{
+    height: 85%;
+    width: 85%;
+    margin: 10px auto 0;
+
+    border-radius: 25px;
+    border: 3px solid var(--arcade-green);
+
+    position: relative;
+   }
+   .profile-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 25px;
+
+    justify-content: center;
+    }
+
+   .profile-image::before {
+    content: "STATUS: ACTIVE";
+    position: absolute;
+    bottom: -10px;
+    right: 20px;
+
+    padding: 3px 12px;
+    background: var(--panel);
+    color: var(--arcade-green);
+
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 3px;
+
+    z-index: 2;
+}
+/*player information*/
+.player-info{
+    display: grid;
+    grid-template-rows: auto;
+
+    margin: 20px;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 3px solid var(--arcade-green);
+    border-radius: 0px 0px 20px 20px;
+    border-top: none;
+}
+.info-box{
+    display:grid;
+    grid-template-columns:  1fr 1fr;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 6px;
+
+    padding: 8px 50px;
+    min-height: 0;
+
+    height: 50px;
+    box-sizing: border-box;
+    box-shadow: var(--arcade-green);
+
+    background-color: var(--panel-light);
+
+    border: 1px solid var(--border);
+    animation: borderPulse 3s ease-in-out infinite;
+    border-radius: 15px;
+    
+}
+.info-box h5 {
+    color: var(--arcade-cyan);
+    text-align:left;
+}
+.player-interest{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    margin: 20px;
+    padding: 10px;
+    gap: 5px;
+
+    justify-content: center;
+    align-items: center;
+
+    border: 3px solid var(--arcade-green);
+    border-radius: 0px 0px 20px 20px;
+    border-top: none;
+}
+.interest-title{
+    color: var(--arcade-cyan)
+}
+.interest-box{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 0px;
+    margin: 3px;
+    padding:0px;
+
+    background-color: var(--panel-light);
+
+    border: 1px solid var(--border);
+    animation: borderPulse 3s ease-in-out infinite;
+    border-radius: 8px;
+}
+.interest-box span >img{
+
+    height:55px;
+    width: 65px;
+
+}
+.interest-box h5{
+    font-size:medium;
+    padding-right: 3px;
+}
+
+/* =========================================================
+   Animations
+   ========================================================= */
+
+    /* animation to slide the content of the tabs down*/
+    @keyframes tabSlideDown {
+
+        from {
+            max-height: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            opacity: 0;
+        }
+
+        to {
+            max-height: 500px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            opacity: 1;
+        }
+
+    }
+    /*animation to make the tittle float*/
+    @keyframes gentleFloat {
+    0% {
+        transform: translateY(0);
+        box-shadow: 0 0 3px rgba(85, 221, 224, 0.2);
+    }
+
+    50% {
+        transform: translateY(-6px);
+        box-shadow: 0 0 15px rgba(85, 221, 224, 0.8);
+    }
+
+    100% {
+        transform: translateY(0);
+        box-shadow: 0 0 3px rgba(85, 221, 224, 0.2);
+    }
+    }
+    /*animation for fade in and out glow*/
+    @keyframes borderPulse {
+    0% {
+        box-shadow: 0 0 3px rgba(85, 221, 224, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 6px rgba(85, 221, 224, 0.8);
+    }
+
+    100% {
+        box-shadow: 0 0 3px rgba(85, 221, 224, 0.2);
+    }
+}
+
+/* =========================================================
+RESPONSIVE LAYOUT
+   ========================================================= */
+   /*tablet*/
+@media screen and (max-width: 1033px) {
+
+    /* Main Layout */
+    .about-display {
+        grid-template-columns: 2fr 1.2fr;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .info-section {
+        margin-left: 5px;
+        padding: 5px;
+    }
+
+    /* Player Profile Title */
+    .info-title {
+        min-height: 150px;
+        padding: 10px 15px;
+    }
+
+    .info-title-text {
+        font-size: large;
+    }
+
+    #title1 {
+        padding-left: 30px;
+    }
+
+    #title2 {
+        padding-left: 100px;
+    }
+
+    #decoration {
+        font-size: 350%;
+    }
+
+    /* Tabs */
+    .info-content {
+        padding: 5px;
+    }
+
+    .tab-button {
+        font-size: medium;
+        padding: 6px;
+    }
+
+    /* Technical Skills */
+    .tech-tab {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Attributes */
+    .display-attributes {
+        margin: 10px;
+        gap: 5px;
+    }
+
+    .attribute-box {
+        padding: 5px;
+    }
+
+    .attribute-box h4 {
+        padding-left: 5px;
+    }
+
+    .attribute-box span,
+    .attribute-box span > img {
+        width: 120px;
+        height: 65px;
+    }
+
+    /* Profile */
+    .profile-section {
+        padding: 8px;
+    }
+
+    .profile-image {
+        width: 90%;
+        height: auto;
+    }
+
+    .profile-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Player Information */
+    .player-info,
+    .player-interest {
+        margin: 10px;
+    }
+
+    .info-box {
+        padding: 5px 10px;
+        height: 45px;
+    }
+
+    /* Interests */
+    .player-interest {
+        grid-template-columns: 1fr 1fr;
+        gap: 4px;
+    }
+
+    .interest-box span > img {
+        width: 50px;
+        height: 45px;
+    }
+
+}
+/*mobile*/
+@media screen and (max-width: 768px) {
+
+    /* Main Layout */
+    .about-display {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin: 10px;
+    }
+
+    .info-section {
+        margin: 0;
+        padding: 5px;
+        min-width: 0;
+    }
+
+    /* Player Profile Title */
+    .info-title {
+        grid-template-columns: 1fr;
+        min-height: 110px;
+        padding: 15px;
+    }
+
+    .info-title-text {
+        text-align: center;
+        font-size: medium;
+    }
+
+    #title1,
+    #title2 {
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    .title-decoration {
+        display: none;
+    }
+
+    /* Tabs */
+    .info-content {
+        padding: 5px;
+        margin-top: 10px;
+    }
+
+    .tabs {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 4px;
+    }
+
+    .tab-button {
+        font-size:x-small;
+        padding: 10px 5px;
+        border-radius: 10px 10px 0 0;
+    }
+
+    /* Tab Content */
+    .tabContent.active {
+        animation: tabSlideDown 0.5s ease forwards;
+    }
+
+    /* Technical Skills */
+    .tech-tab {
+        grid-template-columns: 1fr;
+    }
+
+    .content-left,
+    .content-right {
+        padding: 5px;
+    }
+    /*animation of the tabs*/
+        @keyframes tabSlideDown {
+
+        from {
+            max-height: 0;
+            padding-top: 0;
+            padding-bottom: 0;
+            opacity: 0;
+        }
+
+        to {
+            max-height: 1500px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            opacity: 1;
+        }
+
+    }
+
+    /* Attributes */
+    .attribute-section {
+        padding: 8px;
+    }
+
+    .display-attributes {
+        grid-template-columns: 1fr;
+        margin: 10px 0;
+    }
+
+    .attribute-box {
+        grid-template-columns: 1fr 1fr;
+        padding: 8px;
+    }
+
+    .attribute-box h4 {
+        padding-left: 5px;
+        font-size: small;
+    }
+
+    .attribute-box span,
+    .attribute-box span > img {
+        width: 110px;
+        height: 55px;
+    }
+
+    /* Profile */
+    .profile-section {
+        margin-top: 10px;
+        padding: 10px;
+    }
+
+    .profile-section::before {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .profile-image {
+        width: 75%;
+        height: auto;
+    }
+
+    .profile-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Player Information */
+    .player-info,
+    .player-interest {
+        margin: 10px 0;
+    }
+
+    .info-box {
+        grid-template-columns: 1fr 1fr;
+        padding: 8px;
+        height: auto;
+        min-height: 45px;
+    }
+
+    /* Interests */
+    .player-interest {
+        grid-template-columns: 1fr 1fr;
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .interest-box {
+        grid-template-columns: 0.5fr 1fr;
+    }
+
+    .interest-box span > img {
+        width: 45px;
+        height: 45px;
+        object-fit: contain;
+    }
+
+    .interest-box h5 {
+        font-size: small;
+    }
+
+}

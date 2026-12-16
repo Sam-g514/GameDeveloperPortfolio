@@ -1,0 +1,1248 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(circle,
+    rgba(85, 221, 224, 1) 0%,
+     rgba(143, 227, 136, 1) 100%)1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-green);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-cyan);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-pink);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-pink);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-cyan);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-green);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-cyan);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1024px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+/* =========================================================
+   PROJECT PAGE 
+   ========================================================= */
+/*====================================
+    PROJECTS PAGE
+====================================*/
+
+.projects-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 25px;
+}
+
+
+/*====================================
+    PAGE INTRODUCTION
+====================================*/
+
+.projects-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: var(--arcade-green);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.projects-intro h2 {
+    color: var(--arcade-orange);
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.projects-intro p {
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+
+/*====================================
+    PROJECT STATISTICS
+====================================*/
+
+.project-statistics {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.stat-card {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 35px;
+    text-align: center;
+    min-width: 130px;
+}
+
+.stat-number {
+    display: block;
+    color: var(--arcade-yellow);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.stat-label {
+    display: block;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+
+/*====================================
+    SEARCH AND FILTERS
+====================================*/
+
+.project-controls {
+    margin-bottom: 50px;
+}
+
+.project-search {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.project-search input {
+    width: 100%;
+    max-width: 500px;
+    padding: 14px 18px;
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.project-search input:focus {
+    border-color: var(--arcade-cyan);
+    box-shadow: 0 0 8px rgba(85, 221, 224, 0.2);
+}
+
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.project-filter {
+    padding: 10px 20px;
+    background-color: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.project-filter:hover {
+    border-color: var(--arcade-cyan);
+    color: var(--arcade-cyan);
+}
+
+.project-filter.active {
+    background-color: var(--arcade-purple);
+    color: white;
+    border-color: var(--arcade-purple);
+}
+
+
+/*====================================
+    PROJECT SECTIONS
+====================================*/
+
+.project-section {
+    margin-bottom: 70px;
+}
+
+.project-section-heading {
+    border-left: 4px solid var(--arcade-orange);
+    padding-left: 18px;
+    margin-bottom: 30px;
+}
+
+.project-section-heading h2 {
+    color: var(--arcade-orange);
+    font-size: 26px;
+    margin: 8px 0;
+}
+
+.project-section-heading p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+
+/*Game section uses different accent*/
+
+.game-project-section .project-section-heading {
+    border-color: var(--arcade-purple);
+}
+
+.game-project-section .project-section-heading h2 {
+    color: var(--arcade-purple);
+}
+
+
+/*====================================
+    PROJECT GRID
+====================================*/
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: stretch;
+}
+
+
+/*====================================
+    PROJECT CARDS
+====================================*/
+
+.project-card {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--arcade-cyan);
+}
+
+
+/*====================================
+    PROJECT THUMBNAILS
+====================================*/
+
+.project-thumbnail {
+    height: 190px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+}
+
+.project-thumbnail > span {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.project-thumbnail small {
+    position: absolute;
+    bottom: 15px;
+    font-size: 10px;
+    opacity: 0.7;
+    letter-spacing: 1px;
+}
+
+.thumbnail-symbol {
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.web-thumbnail {
+    background: linear-gradient(135deg, #29253F, #3B3452);
+    color: var(--arcade-cyan);
+}
+
+.emberborn-thumbnail {
+    position: relative;
+    overflow: hidden;
+    height: 190px;
+    background-color: var(--panel);
+}
+.emberborn-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.mails-thumbnail {
+    position: relative;
+    overflow: hidden;
+    height: 190px;
+    background-color: var(--panel);
+}
+.mails-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.emberborn-thumbnail .thumbnail-symbol,
+.mails-thumbnail .thumbnail-symbol {
+    font-size: 27px;
+}
+
+
+/*====================================
+    PROJECT CARD CONTENT
+====================================*/
+
+.project-card-content {
+    padding: 22px;
+}
+
+.project-type {
+    color: var(--arcade-green);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.game-type {
+    color: var(--arcade-orange);
+}
+
+.development-type {
+    color: var(--arcade-purple);
+}
+
+.project-card-content h3 {
+    color: var(--text);
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.project-card-content p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 62px;
+}
+
+
+/*====================================
+    TECHNOLOGY TAGS
+====================================*/
+
+.technology-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 15px 0;
+}
+
+.technology-tags span {
+    background-color: var(--panel-light);
+    color: var(--arcade-yellow);
+    border-radius: 5px;
+    padding: 6px 9px;
+    font-size: 11px;
+}
+
+
+/*====================================
+    EXPAND BUTTON
+====================================*/
+
+.expand-project-button {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    color: var(--arcade-cyan);
+    border: none;
+    border-top: 1px solid var(--border);
+    padding: 15px 0 0;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.expand-project-button:hover {
+    color: var(--arcade-yellow);
+}
+
+.expand-project-button span {
+    font-size: 20px;
+}
+
+
+/* Project Link Button */
+.project-link {
+    display: inline-block;
+    padding: 10px 20px;
+
+    background: linear-gradient(135deg, #A879FF, #F16B9A);
+    color: #19182B;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+
+    border: 2px solid transparent;
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.project-link:hover {
+    background: transparent;
+    color: #55DDE0;
+    border: 2px solid #55DDE0;
+
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+}
+
+/*====================================
+    EXPANDED CARD DETAILS
+====================================*/
+
+.project-expanded-content {
+    display: none;
+}
+
+
+/*Dark background behind expanded card*/
+
+.project-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.82);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+.project-overlay.active {
+    display: block;
+}
+
+
+/*Expanded project card*/
+
+.project-card.is-expanded {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(1000px, 92vw);
+    max-height: 90vh;
+    overflow-y: auto;
+    z-index: 1001;
+    border: 2px solid var(--arcade-purple);
+    box-shadow: 0 0 30px rgba(168, 121, 255, 0.2);
+    cursor: default;
+}
+
+
+/*Remove hover effect while expanded*/
+
+.project-card.is-expanded:hover {
+    transform: translate(-50%, -50%);
+}
+
+
+/*Hide the normal card button when expanded*/
+
+.project-card.is-expanded .expand-project-button {
+    display: none;
+}
+
+
+/*Show expanded information*/
+
+.project-card.is-expanded .project-expanded-content {
+    display: block;
+    padding: 25px;
+    border-top: 1px solid var(--border);
+}
+
+
+/*Expanded headings*/
+
+.project-expanded-content h3 {
+    color: var(--arcade-orange);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.project-expanded-content h4 {
+    color: var(--arcade-green);
+    margin: 25px 0 12px;
+}
+
+.project-expanded-content p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.project-expanded-content ul {
+    color: var(--text-muted);
+    padding-left: 22px;
+    line-height: 1.9;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/*====================================
+    PROJECT MEDIA PLACEHOLDER
+====================================*/
+
+.project-media-large {
+    min-height: 300px;
+    margin: 25px 0;
+    background: linear-gradient(135deg, #19182B, #3B3452);
+    border: 1px dashed var(--arcade-purple);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.project-media-large span {
+    color: var(--arcade-yellow);
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-media-large p {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.emberborn-media {
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+    min-height: auto;
+    aspect-ratio: 16 / 9;
+    background-color: #000;
+}
+
+.emberborn-media video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+}
+
+.mails-media {
+    border-color: var(--arcade-cyan);
+}
+
+.prod-img{
+    height: 500px;
+    width: 400px;
+}
+
+/*====================================
+    PROJECT INFORMATION
+====================================*/
+
+.project-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.project-info-grid div {
+    background-color: var(--panel-light);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.project-info-grid span {
+    display: block;
+    color: var(--text-muted);
+    font-size: 11px;
+    margin-bottom: 8px;
+}
+
+.project-info-grid strong {
+    color: var(--arcade-yellow);
+    font-size: 13px;
+}
+
+
+/*====================================
+    PROJECT LINKS
+====================================*/
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+.project-links-html{
+    align-items: center;
+    justify-content: center;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: var(--arcade-purple);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    background-color: var(--arcade-cyan);
+    color: var(--background);
+}
+
+.secondary-link {
+    background-color: var(--panel-light);
+    border: 1px solid var(--border);
+}
+
+
+/*====================================
+    NO RESULTS MESSAGE
+====================================*/
+
+.no-projects-message {
+    display: none;
+    text-align: center;
+    padding: 50px 20px;
+    color: var(--text-muted);
+}
+
+.no-projects-message h3 {
+    color: var(--arcade-orange);
+    margin-bottom: 10px;
+}
+
+.no-projects-message.active {
+    display: block;
+}
+
+
+/*====================================
+    RESPONSIVE DESIGN
+====================================*/
+
+@media (max-width: 950px) {
+
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .projects-container {
+        padding: 30px 15px;
+    }
+
+    .projects-intro h2 {
+        font-size: 30px;
+    }
+
+    .project-statistics {
+        gap: 8px;
+    }
+
+    .stat-card {
+        min-width: 0;
+        padding: 15px 12px;
+        flex: 1;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card.is-expanded {
+        width: 95vw;
+        max-height: 92vh;
+    }
+
+    .project-card.is-expanded .project-expanded-content {
+        padding: 18px;
+    }
+
+    .project-media-large {
+        min-height: 200px;
+    }
+
+}
+
+/* =========================================================
+   WEB PROJECT CARD STYLING
+========================================================= */
+
+/* Project thumbnails */
+.project-thumbnail {
+    height: 190px;
+    overflow: hidden;
+    position: relative;
+}
+
+.project-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Product Management thumbnail */
+.product-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #19182B, #3B3452);
+}
+
+.product-thumbnail > span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    padding: 6px 9px;
+    border-radius: 5px;
+    background: rgba(25, 24, 43, 0.9);
+    color: #FFE066;
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   PERSONAL PORTFOLIO PLACEHOLDER
+========================================================= */
+
+.portfolio-placeholder {
+    background:
+        radial-gradient(circle at 78% 22%,
+        rgba(85, 221, 224, 0.18), transparent 30%),
+        linear-gradient(135deg, #19182B, #302747, #493052);
+
+    padding: 18px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-window {
+    width: 78%;
+    height: 76%;
+
+    border: 1px solid rgba(85, 221, 224, 0.55);
+    border-radius: 9px;
+
+    background: rgba(25, 24, 43, 0.9);
+
+    box-shadow: 0 0 22px rgba(168, 121, 255, 0.22);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.placeholder-window-bar {
+    position: absolute;
+    top: 28px;
+    left: 28px;
+
+    display: flex;
+    gap: 5px;
+}
+
+.placeholder-window-bar span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #F16B9A;
+}
+
+.placeholder-window-bar span:nth-child(2) {
+    background: #FFE066;
+}
+
+.placeholder-window-bar span:nth-child(3) {
+    background: #8FE388;
+}
+
+.placeholder-code {
+    color: #55DDE0;
+    font-family: monospace;
+    font-size: 36px;
+    font-weight: bold;
+
+    text-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+}
+
+.placeholder-window strong {
+    color: #F0EAF5;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.placeholder-window small {
+    color: #F16B9A;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+.portfolio-placeholder > span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+
+    padding: 6px 9px;
+    border-radius: 5px;
+
+    background: rgba(25, 24, 43, 0.9);
+    color: #FFE066;
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   CSS PRACTICE PLACEHOLDER
+========================================================= */
+
+.css-placeholder {
+    background:
+        radial-gradient(circle at 20% 80%,
+        rgba(241, 107, 154, 0.18), transparent 32%),
+        linear-gradient(135deg, #29253F, #19182B);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.css-placeholder-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.css-brackets {
+    color: #55DDE0;
+    font-family: monospace;
+    font-size: 36px;
+    font-weight: bold;
+
+    text-shadow: 0 0 15px rgba(85, 221, 224, 0.35);
+}
+
+.css-placeholder-content strong {
+    color: #FFE066;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.css-placeholder-content small {
+    color: #B8B1C9;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.css-placeholder > span {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+
+    padding: 6px 9px;
+    border-radius: 5px;
+
+    background: rgba(25, 24, 43, 0.9);
+    color: #FFE066;
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   PROJECT LINKS / BUTTONS
+========================================================= */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.project-link,
+.project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 42px;
+    box-sizing: border-box;
+
+    padding: 10px 18px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, #A879FF, #F16B9A);
+    color: #19182B;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: bold;
+
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.project-link:hover,
+.project-button:hover {
+    transform: translateY(-3px);
+
+    background: transparent;
+    border-color: #55DDE0;
+    color: #55DDE0;
+
+    box-shadow: 0 0 14px rgba(85, 221, 224, 0.25);
+}
+
+
+/* Secondary button */
+.project-link.secondary-link {
+    background: #3B3452;
+    border-color: #B8B1C9;
+    color: #F0EAF5;
+}
+
+.project-link.secondary-link:hover {
+    background: transparent;
+    border-color: #F16B9A;
+    color: #F16B9A;
+}
+
+
+/* Responsive layout */
+@media (max-width: 650px) {
+
+    .placeholder-window {
+        width: 88%;
+    }
+
+    .project-links {
+        flex-direction: column;
+    }
+
+    .project-link,
+    .project-button {
+        width: 100%;
+    }
+
+}
+.product-management-placeholder {
+    background:
+        radial-gradient(circle at 80% 20%,
+        rgba(143, 227, 136, 0.18), transparent 32%),
+        linear-gradient(135deg, #29253F, #19182B);
+}
+
+.product-management-placeholder .css-brackets {
+    color: var(--arcade-green);
+}

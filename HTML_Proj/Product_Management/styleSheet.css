@@ -1,0 +1,146 @@
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(239, 244, 248);
+    color: #333;
+
+    margin: 0px;
+}
+
+
+/* HEADER */
+
+.header {
+    color: green;
+    padding: 25px;
+    text-align: center;
+}
+
+.header h1 {
+    margin-bottom: 20px;
+}
+
+
+/* NAVIGATION */
+
+.navBar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+
+    background-color: green;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    background-color:green;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+   color: yellow;
+}
+
+
+/* CONTENT SECTIONS */
+
+.content {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.content h2 {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+
+/* PRODUCT FORMS */
+
+.productForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+textarea,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100%;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* TABLE */
+
+.tableView {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tableView th,
+.tableView td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.tableView th {
+    background-color: green;
+    color: white;
+}
+
+
+/* DELETE PRODUCT LIST */
+
+.deleteItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.deleteItem button {
+    background-color: #e05252;
+}
+
+.deleteItem button:hover {
+    background-color: #c53030;
+}
+
+
+/* BUTTON SPACING */
+
+#refreshProducts {
+    display: block;
+    margin: 0 auto;
+}

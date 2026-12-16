@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+
+    <!--link to CSS file-->
+    <link rel="StyleSheet" href="CSS_files/StyleSheetAbout.css">
+    <!--link to javascript file-->
+    <script src="JavaScript_files/aboutMe.js" defer></script>
+    <!--link to google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header class="header-display">  
+        <!--Custome design-->
+        <div class="header-design">
+
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-slash">/</span>
+            <span class="logo-bracket">&gt;</span>
+
+        </div>  
+        <!--Professional Title-->
+        <section class="header-brand">
+            <div>
+                <h1>Samantha Goguen</h3>
+            </div>
+
+            <div>
+                <h3>Junior Game Developer</h5>
+            </div>
+
+        </section>
+
+        <!--Nav Bar-->
+        <nav class="navbar">
+
+            <div><a href="HomePage.html">Home</a></div>
+
+            <div><a href="AboutMe.html">About</a></div>
+
+            <div><a href="MySkills.html">Skills</a></div>
+
+            <div><a href="MyProjects.html">Projects</a></div>
+
+            <div><a href="WebGame.html">Game</a></div>
+
+            <div><a href="ContactMe.html">Contact</a></div>
+
+        </nav>
+
+    </header>
+
+    <main>
+    
+        <div class="about-display">
+
+            <!--Infomation (About Me)-->
+            <div class="info-section">
+
+                <div class="info-title">
+                    <div class="info-title-text">
+                        <h1 id="title1" class="silkscreen-bold">Character</h2>
+                        <h1 id="title2" class="silkscreen-bold">Profile</h2>
+                    </div>
+
+                    <div class="title-decoration">
+                        <h1 class="silkscreen-bold" id="decoration" >>></h1>
+                    </div>
+                </div>
+
+                <div class="info-content">
+                    <!--tab links-->
+                    <div class="tabs">
+                        <button class="tab-button silkscreen-bold" onClick="OpenTab(event, 'Backstory')">Backstory</button>
+                        <button class="tab-button silkscreen-bold" onClick="OpenTab(event, 'Education')">Education</button>
+                        <button class="tab-button silkscreen-bold" onClick="OpenTab(event, 'techSkills')">Tech Skills</button>
+                        <button class="tab-button silkscreen-bold" onClick="OpenTab(event, 'CurrentQuest')">Current quest</button>
+                    </div>
+
+                    <div class="tab-panels">
+                        <!--Tab Content-->
+                        <!--tab1-->
+                        <div id="Backstory" class="tabContent active">
+                            <P>Hello! I'm Samantha, an aspiring game developer
+                                 currently studying Computer Science – Game Development
+                                  at LaSalle College.
+                            </P>
+                            <P>I'm someone who enjoys both the creative and technical sides
+                                    of game development. I love exploring new ideas, solving problems,
+                                    and finding ways to bring imagination to life through interactive
+                                    experiences.
+                            </P>
+                            <p>When I'm not working on personal projects, you can usually
+                                find me enjoying a board game with friends and family,
+                                exploring other aspects of game development like 2D and 
+                                3D modelling, or simply relaxing with a cup of coffee and a good 
+                                book to lose myself in. I enjoy trying new things, learning new skills, 
+                                and making time for the little things that fuel my inspiration.
+                            </p>
+                            
+                        </div>
+
+                        <!--tab2-->
+                        <div id="Education" class="tabContent">
+                            <h3 class="silkscreen-regular class-blue">CURRENT PROGRAM</h3>
+                            <P>LaSalle College Computer Science - Game Development
+                                currently completing my third year and final year.
+                            </P>
+
+                            <h3 class="silkscreen-regular class-blue">EDUCATIONAL HISTORY</h3>
+                            <p>Earned my General Educational Development (GED)
+                                 certificate through North Grenville District High
+                                  School in Kemptville, Ontario.
+                            </p>
+
+                            <h3 class="silkscreen-regular class-blue">RELEVENT COURSEWORK AND TRAINING</h3>
+                            <p>Throughout my program, I've had the opportunity to
+                                 explore different areas of development, including:
+                            </p>
+
+                            <ul>
+                                <li>Programming and software development</li>
+                                <li>HTML and CSS</li>
+                                <li>JavaScript and Web development</li>
+                                <li>Java and Database development</li>
+                                <li>Game development and Design</li>
+                            </ul>
+
+                            <p>My coursework has helped me develop both
+                                 technical knowledge and creative problem-solving 
+                                 skills.</p>
+                        </div>
+
+                        <!--tab3-->
+                        <div id="techSkills" class="tabContent tech-tab">
+                            <div class="content-left">
+                                <h3 class="silkscreen-regular class-blue">PROGRAMMING</h3>
+                                <ul>
+                                    <li>Java</li>
+                                    <li>C#</li>
+                                    <li>C++</li>
+                                    <li>Programming Fundamentals</li>
+                                    <li>OOP - Object-Oriented Programming</li>
+                                </ul>
+
+                                <h3 class="silkscreen-regular class-blue">GAME DEVELOPMENT</h3>
+                                <ul>
+                                    <li>Unity</li>
+                                    <li>Unreal Engine 5</li>
+                                    <li>Blueprint Visual Scripting</li>
+                                    <li>Game Design Fundamentals</li>
+                                </ul>
+                            </div>
+                            <div class="content-right">
+                                <h3 class="silkscreen-regular class-blue">WEB DEVELPMENT</h3>
+                                <ul>
+                                    <li>HTML</li>
+                                    <li>CSS</li>
+                                    <li>JavaScript</li>
+                                    <li>Responsive Web Deisgn</li>
+                                </ul>
+                                <h3 class="silkscreen-regular class-blue">DEVELOPMENT TOOLS</h3>
+                                <ul>
+                                    <li>GitHub</li>
+                                    <li>GitHub Desktop</li>
+                                    <li>Visual Studio</li>
+                                    <li>Oracle</li>
+                                    <li>Perforce</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!--tab4-->
+                        <div id="CurrentQuest" class="tabContent">
+                            <h3 class="silkscreen-regular class-blue">Main Quest: Become a Game Dev</h3>
+                            <p>My goal is to pursue a career in  the gaming industry,
+                                where I can combine my creativity and technical knowledge
+                                 to create engaging and memorable gaming experiences.
+                            </p>
+
+                            <h3 class="silkscreen-regular class-blue">Skills to develop </h3>
+                            <ul>
+                                <li>Improve my programming and problem-solving abilities.</li>
+                                <li>Gain more experience with game engines and development tools.</li>
+                                <li>Strengthen my understanding of game mechanics and systems.</li>
+                                <li>Learn new technologies and programming languages.</li>
+                                <li>Continue developing my skills in 2D and 3D design.</li>
+                            </ul>
+
+                            <h3 class="silkscreen-regular class-blue">Long-Term Goal</h3>
+                            <p>I hope to become a well-rounded game developer capable of
+                                 contributing to different aspects of game production, from
+                                  the initial concept to the finished experience.
+                            </p>
+                            <p>Additionally, i want to continue learning, take on new challenges,
+                                 and eventually contribute to projects that bring interesting
+                                  worlds and stories to life.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="attribute-section">
+                    <h2 class="silkscreen-bold class-blue">Player Attributes</h2>
+
+                    <div class="display-attributes">
+                        <div class="attribute-box class-blue">
+                            <h4 class="silkscreen-regular">Collaboration</h4>
+                            <span><img src="Other_Content/fourPoints_bar.png" alt="pointBar"></span>
+                        </div>
+
+                        <div class="attribute-box class class-blue">
+                            <h4 class="silkscreen-regular">Time Management</h4>
+                            <span><img src="Other_Content/threePoints_bar.png" alt="pointBar"></span>
+                        </div>
+
+                        <div class="attribute-box">
+                            <h4 class="silkscreen-regular class-blue">Problem Solving</h4>
+                            <span><img src="Other_Content/fourPoints_bar.png" alt="pointBar"></span>
+                        </div>
+
+                        <div class="attribute-box">
+                            <h4 class="silkscreen-regular class-blue">Adaptibility</h4>
+                            <span><img src="Other_Content/fourPoints_bar.png" alt="pointBar"></span>
+                        </div>
+
+                        <div class="attribute-box">
+                            <h4 class="silkscreen-regular class-blue">Coffee Addiction</h4>
+                            <span><img src="Other_Content/full_bar.png" alt="pointBar"></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!--tab section to display-->
+            <div class="profile-section">
+                <!--profile picture-->
+                <div class="profile-image">
+                    <img src="Other_Content/pixel_portrai1.png" alt="Portrait">
+                </div>
+                <!--extra info-->
+                <div>
+                    <!--information about me-->
+                    <div class="player-info">
+
+                        <div class="info-box">
+                            <h5 class="silkscreen-bold">LOCATION:</h5>
+                            <p>Montreal</p>
+                        </div>
+
+                        <div class="info-box">
+                            <h5 class="silkscreen-bold">CLASS:</h5>
+                            <p>Game Developer</p>
+                        </div>
+
+                        <div class="info-box">
+                            <h5 class="silkscreen-bold">LEVEL:</h5>
+                            <p>Student</p>
+                        </div>
+
+                        <div class="info-box">
+                            <h5 class="silkscreen-bold">LANGUAGE:</h5>
+                            <p>EN / FR</p>
+                        </div>
+                    </div>
+                    <!--personal interests-->
+                    <div>
+                        <div class="interest-title">
+                            <h3 class="silkscreen-bold">Interests</h3>
+                        </div>
+
+                        <div class="player-interest">
+                            <div class="interest-box">
+                                <span><img src="Other_Content/Book_icon.png" alt="bookIcon"></span>
+                                <h5 class="silkscreen-bold">Reading</h5>
+                            </div>
+
+                            <div class="interest-box">
+                                <span><img src="Other_Content/Controller_icon.png" alt="ControllerIcon"></span>
+                                <h5 class="silkscreen-bold">Gaming</h5>
+                            </div>
+
+                            <div class="interest-box">
+                                <span><img src="Other_Content/Knitting_icon.png" alt="KnittingIcon"></span>
+                                <h5 class="silkscreen-bold">Knitting</h5>
+                            </div>
+                            
+                            <div class="interest-box">
+                                <span><img src="Other_Content/dnd_icon.png" alt="dndIcon"></span>
+                                <h5 class="silkscreen-bold">D&D</h5>
+                            </div>
+
+                            <div class="interest-box">
+                                <span><img src="Other_Content/drawing_icon.png" alt="DrawingIcon"></span>
+                                <h5 class="silkscreen-bold">Drawing</h5>
+                            </div>
+
+                            <div class="interest-box">
+                                <span><img src="Other_Content/Music_icon.png" alt="musicIcon"></span>
+                                <h5 class="silkscreen-bold">Music</h5>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                
+
+
+            </div>
+
+        </div>
+    </main>
+    
+</body>
+</html>

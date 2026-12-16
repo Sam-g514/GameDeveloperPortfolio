@@ -1,0 +1,634 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(
+    circle,
+    rgba(255, 224, 102, 1) 0%,
+    rgba(168, 121, 255, 1) 50%,
+    rgba(241, 107, 154, 1) 100%
+    ) 1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-purple);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-pink);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-cyan);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-cyan);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-pink);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-purple);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-yellow);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1032px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        width: 100%;
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+
+
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* =========================================================
+   HOME PAGE - MAIN SECTION 1
+   ========================================================= */
+   .main-display1{
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    justify-content: center;
+    align-items: start;
+    gap: 30px;
+
+    margin: 0px 20px;
+    padding: 30px;
+   }
+   .profile-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 25px;
+        background-color: var(--panel);
+
+        border: 2px solid var(--border);
+        border-radius: 15px;
+   }
+/* PROFILE*/
+.profile-image{
+    border: 4px solid var(--home-secondary);
+    border-radius: 90%;
+    height: 250px;
+    width: 250px;
+}
+.profile-name {
+    text-align: center;
+}
+
+.profile-name h2 {
+    color: var(--home-accent);
+    margin-bottom: 0px;
+}
+
+.profile-name h4 {
+    color: var(--text-muted);
+    margin-top: 0px;
+}
+.profile-info{
+
+    width: 80%;
+    margin-top: 15px;
+    padding-top: 15px;
+
+    border-top: 2px solid var(--arcade-yellow);
+}
+.profile-box{
+    background-color: var(--background);
+    border-radius: 40px;
+    border-color: 3px solid var(--border);
+
+    width: 95%;
+    padding: 5px;
+    margin-top: 5px;
+
+    text-align: center;
+}
+.profile-box h4{
+    color: var(--home-accent);
+}
+.profile-box p{
+    color: var(--text-muted)
+}
+
+.intro-section{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    padding: 25px;
+    margin-top: 10px;
+
+}
+/* WELCOME TITLE */
+.welcome-title h1 {
+    color: var(--home-accent);
+    text-align: center;
+
+    padding: 10px;
+}
+.intro-title{
+    color: var(--home-accent);
+    text-align: center;
+
+    border-top: 2px solid var(--arcade-yellow);
+}
+
+
+/* INTRODUCTION TEXT */
+.welcome-text,
+.intro-text {
+    color: var(--text-muted);
+    text-align: center;
+    line-height: 2;
+    font-size: large;
+
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+p:hover{
+    color: var(--text);
+}
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+@media screen and (max-width: 1024px) {
+
+    .main-display1 {
+        grid-template-columns: 0.7fr 1fr;
+        gap: 20px;
+        padding: 20px;
+        margin: 0;
+    }
+
+    .profile-section {
+        padding: 15px;
+    }
+
+    .profile-image {
+        width: 160px;
+        height: 200px;
+    }
+
+    .profile-info {
+        width: 95%;
+    }
+
+    .profile-box {
+        width: 95%;
+        box-sizing: border-box;
+    }
+
+    .intro-section {
+        padding: 5px;
+    }
+    .welcome-text,
+    .intro-text {
+    line-height: 2;
+    font-size:small;
+    }
+    
+
+}
+/* MOBILE RESPONSIVE LAYOUT */
+@media screen and (max-width: 768px) {
+
+    .main-display1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        padding: 15px;
+        gap: 25px;
+    }
+
+    /* PROFILE SECTION */
+
+    .profile-section {
+        width: 100%;
+        max-width: 450px;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .profile-image {
+        width: 150px;
+        height: 185px;
+    }
+
+    .profile-info {
+        width: 100%;
+    }
+
+    .profile-box {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* INTRODUCTION SECTION */
+
+    .intro-section {
+        width: 100%;
+        max-width: 700px;
+        box-sizing: border-box;
+        padding: 5px;
+    }
+
+    .welcome-title h1 {
+        font-size: 26px;
+    }
+
+    .intro-text h2 {
+        font-size: 22px;
+    }
+
+    .welcome-text,
+    .intro-text {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+}
+/* =========================================================
+   HOME PAGE - MAIN SECTION 2
+   ========================================================= */
+   .main-display2{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+
+    margin: 20px;
+    padding: 15px;
+
+    gap: 30px;
+    border-top: 2px solid var(--arcade-yellow);
+   }
+ /*Skills display*/
+ .skill-box{
+    padding: 15px;
+
+    background-color: var(--panel);
+    border: 3px solid var(--border);
+    border-radius: 10px;
+
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+ }
+ .skill-box h2{
+    color: var(--home-accent);
+    text-align: center;
+ }
+ .skill-box h4{
+    text-align: left;
+    padding-left: 40px;
+
+    color: var(--arcade-purple);
+ }
+ .skill-list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:center;
+
+    gap: 15px;
+
+ }
+ .skill-list span{
+    background-color: var(--panel);
+    border: 3px solid var(--border);
+    border-radius: 8px;
+
+    height: 60px;
+    width: 60px;
+
+    padding: 5px;
+    text-align: center;
+ }
+ .skill-button{
+    text-align: right;
+    padding: 8px;
+    margin-top: 10px;
+ }
+#home-button{
+    margin: 5px;
+    padding: 5px;
+
+    border-radius: 8px;
+    border: 2px solid var(--background);
+    background-color: var(--background);
+
+    color: var(--text-muted);
+    font-weight: 1000;
+}
+#home-button:hover{
+    border: 2px solid var(--arcade-yellow);
+    background-color: var(--panel);
+
+    color: var(--text); 
+}
+
+
+   /*Project showCase*/
+.project-display{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    justify-content: space-evenly;
+    align-items: start;
+
+    gap: 10px;
+    padding: 10px;
+}
+.project-title{
+    display:grid;
+    grid-template-columns: 2fr 1fr;
+    
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 15px;
+}
+.project-title h1{
+    color: var(--arcade-pink);
+}
+.project-section{
+    background-color: var(--panel);
+    border-radius: 10px;
+    border: 3px solid var(--border);
+}
+.proj-article{
+    border: 2px solid var(--arcade-purple);
+    border-radius: 10px;
+    background-color: var(--background);
+
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    height: 350px;
+    width: 250px;
+
+    padding: 10px;
+}
+.project-image{
+    height: 150px;
+    width: 150px;
+
+    border-radius: 6px;
+    border: 2px solid var(--arcade-yellow);
+}
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+@media screen and (max-width: 1024px) {
+
+
+
+}
+/* MOBILE RESPONSIVE LAYOUT */
+@media screen and (max-width: 768px) {
+
+.main-display2{
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+    justify-content: center;
+    
+
+    margin: 20px;
+    padding: 15px;
+
+    gap: 30px;
+    border-top: 2px solid var(--arcade-yellow);  
+}
+.skill-box h4{
+    text-align: left;
+    padding-left: 20px;
+
+}
+.skill-list{
+    justify-content: start;
+}
+
+}

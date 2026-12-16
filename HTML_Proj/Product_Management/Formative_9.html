@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Management</title>
+
+    <link rel="stylesheet" href="styleSheet.css">
+    <script src="formative_9.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Product Management</h1>
+
+        <nav class="navBar">
+            <button type="button" id="create">Create Product</button>
+            <button type="button" id="read">Read Product</button>
+            <button type="button" id="update">Update Product</button>
+            <button type="button" id="delete">Delete Product</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- CREATE PRODUCT -->
+        <section id="createSection" class="content">
+
+            <h2>Create Product</h2>
+
+            <div class="productForm">
+
+                <input type="text" id="product-name"
+                    placeholder="Enter Product" required>
+
+                <input type="number" id="product-price"
+                    placeholder="Enter Price" min="0" step="0.01" required>
+
+                <textarea id="product-description"
+                    placeholder="Enter Description" required></textarea>
+
+                <button type="button" id="createProduct">
+                    Create Product
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- READ PRODUCTS -->
+        <section id="readSection" class="content" hidden>
+
+            <h2>Product List</h2>
+
+            <button type="button" id="refreshProducts">
+                Refresh Products
+            </button>
+
+            <table class="tableView">
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Price</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+
+                <tbody id="productList"></tbody>
+
+            </table>
+
+        </section>
+
+
+        <!-- UPDATE PRODUCT -->
+        <section id="updateSection" class="content" hidden>
+
+            <h2>Update Product</h2>
+
+            <div class="productForm">
+
+                <label for="updateSelect">
+                    Select a product:
+                </label>
+
+                <select id="updateSelect">
+                    <option value="">Choose a product</option>
+                </select>
+
+                <input type="text" id="updateName"
+                    placeholder="Product Name">
+
+                <input type="number" id="updatePrice"
+                    placeholder="Product Price" min="0" step="0.01">
+
+                <textarea id="updateDescription"
+                    placeholder="Product Description"></textarea>
+
+                <button type="button" id="updateProduct">
+                    Save Changes
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- DELETE PRODUCT -->
+        <section id="deleteSection" class="content" hidden>
+
+            <h2>Delete Product</h2>
+
+            <div id="deleteList"></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

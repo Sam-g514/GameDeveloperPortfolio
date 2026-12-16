@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyProj</title>
+
+    <link rel="StyleSheet" href="CSS_files/StyleSheetMyProj.css">
+    <!--link to javascript file-->
+    <script src="JavaScript_files/MyProj.js" defer></script>
+</head>
+
+<body>
+    <header class="header-display">  
+        <!--Custome design-->
+        <div class="header-design">
+
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-slash">/</span>
+            <span class="logo-bracket">&gt;</span>
+
+        </div>  
+        <!--Professional Title-->
+        <section class="header-brand">
+            <div>
+                <h1>Samantha Goguen</h3>
+            </div>
+
+            <div>
+                <h3>Junior Game Developer</h5>
+            </div>
+
+        </section>
+
+        <!--Nav Bar-->
+        <nav class="navbar">
+
+            <div><a href="HomePage.html">Home</a></div>
+
+            <div><a href="AboutMe.html">About</a></div>
+
+            <div><a href="MySkills.html">Skills</a></div>
+
+            <div><a href="MyProjects.html">Projects</a></div>
+
+            <div><a href="WebGame.html">Game</a></div>
+
+            <div><a href="ContactMe.html">Contact</a></div>
+
+        </nav>
+
+    </header>
+
+    <!--Main Projects Content-->
+<main class="projects-container">
+
+    <!--Page Introduction-->
+    <section class="projects-intro">
+
+        <span class="section-label">MY DEVELOPMENT JOURNEY</span>
+
+        <h2>My Projects</h2>
+
+        <p>
+            A collection of projects, experiments, and interactive
+            experiences developed throughout my journey as a programmer
+            and aspiring game developer.
+        </p>
+
+    </section>
+
+
+    <!--Project Statistics-->
+    <section class="project-statistics">
+
+        <div class="stat-card">
+            <span class="stat-number" id="total-projects">0</span>
+            <span class="stat-label">Projects</span>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-number">02</span>
+            <span class="stat-label">Game Projects</span>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-number">03</span>
+            <span class="stat-label">other Projects</span>
+        </div>
+
+    </section>
+
+
+    <!--Project Search and Filters-->
+    <section class="project-controls">
+
+        <div class="project-search">
+            <input
+                type="text"
+                id="project-search"
+                placeholder="Search projects or technologies..."
+            >
+        </div>
+
+        <div class="project-filters">
+
+            <button class="project-filter active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="project-filter" data-filter="web">
+                Web Development
+            </button>
+
+            <button class="project-filter" data-filter="game">
+                Game Development
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!--PROJECT CONTENT-->
+    <section class="project-gallery">
+
+
+        <!--================================
+            WEB DEVELOPMENT PROJECTS
+        =================================-->
+
+        <section class="project-section" data-section="web">
+
+            <div class="project-section-heading">
+                <div>
+                    <span class="section-label">01 / WEB DEVELOPMENT</span>
+                    <h2>Web Projects</h2>
+                    <p>Websites, programming exercises, and interactive applications.</p>
+                </div>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- PROJECT 1: PERSONAL PORTFOLIO -->
+                <article class="project-card"
+                    data-category="web"
+                    data-search="personal portfolio website html css javascript">
+
+                    <div class="project-thumbnail web-thumbnail portfolio-placeholder">
+                        <div class="placeholder-window">
+                            <div class="placeholder-window-bar">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="placeholder-code">&lt;/&gt;</div>
+                            <strong>MY PORTFOLIO</strong>
+                            <small>DESIGN · CODE · CREATE</small>
+                        </div>
+
+                    </div>
+
+                    <div class="project-card-content">
+
+                        <span class="project-type">WEB DEVELOPMENT</span>
+
+                        <h3>Personal Portfolio Website</h3>
+
+                        <p>
+                            My personal developer portfolio, designed to showcase
+                            my projects, technical skills, and journey into game development.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <button class="expand-project-button" type="button">
+                            Explore Project <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <div class="project-expanded-content">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            This website was created as a personal portfolio to present
+                            my work, highlight the technologies I am learning, and provide
+                            visitors with an overview of my development experience.
+                        </p>
+
+                        <h4>Project Focus</h4>
+
+                        <ul>
+                            <li>Designed a consistent visual identity and page layout.</li>
+                            <li>Organized project, skills, about, and contact sections.</li>
+                            <li>Used HTML and CSS to build and style the website.</li>
+                            <li>Added JavaScript to support interactive page features.</li>
+                        </ul>
+
+                        <h4>Technologies Used</h4>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="HTML_Proj/Portfolio_SourceCode.html" target="_blank" class="project-link">
+                                Source Code
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 2: CSS FORMATIVE -->
+                <article class="project-card"
+                    data-category="web"
+                    data-search="css formative styling practice html css">
+
+                    <div class="project-thumbnail web-thumbnail css-placeholder">
+
+                        <div class="css-placeholder-content">
+                            <span class="css-brackets">{ CSS }</span>
+                            <strong>STYLE &amp; DESIGN</strong>
+                            <small>LAYOUT · COLOUR · TYPOGRAPHY</small>
+                        </div>
+
+                    </div>
+
+                    <div class="project-card-content">
+
+                        <span class="project-type">HTML &amp; CSS</span>
+
+                        <h3>CSS Styling Practice</h3>
+
+                        <p>
+                            A formative project focused on practicing CSS styling,
+                            experimenting with layouts, colours, spacing, and presentation.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <button class="expand-project-button" type="button">
+                            Explore Project <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <div class="project-expanded-content">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            This project gave me an opportunity to practice styling
+                            webpages with CSS and explore how different visual properties
+                            affect the structure and appearance of a page.
+                        </p>
+
+                        <h4>What I Practiced</h4>
+
+                        <ul>
+                            <li>Applying CSS rules to HTML elements.</li>
+                            <li>Experimenting with colours, spacing, and typography.</li>
+                            <li>Improving the layout and visual presentation of a webpage.</li>
+                        </ul>
+
+                        <h4>Technologies Used</h4>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="HTML_Proj/CSS_Formative/web.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                                Live Preview ↗
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+
+                <!-- PROJECT 3: PRODUCT MANAGEMENT -->
+                <article class="project-card"
+                    data-category="web"
+                    data-search="javascript product management CRUD application">
+                    
+                    <div class="project-thumbnail web-thumbnail css-placeholder product-management-placeholder">
+
+                        <div class="css-placeholder-content">
+                            <span class="css-brackets">{ JS }</span>
+                            <strong>PRODUCT MANAGEMENT</strong>
+                            <small>CREATE · READ · UPDATE · DELETE</small>
+                        </div>
+
+                    </div>
+
+                    <div class="project-card-content">
+
+                        <span class="project-type">JAVASCRIPT</span>
+
+                        <h3>Product Management Application</h3>
+
+                        <p>
+                            An interactive application designed to manage products
+                            through create, read, update, and delete operations.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <button class="expand-project-button" type="button">
+                            Explore Project <span>↗</span>
+                        </button>
+
+                    </div>
+
+                    <div class="project-expanded-content">
+
+                        <h3>Project Overview</h3>
+
+                        <p>
+                            A JavaScript application that uses an array as a local
+                            data store to manage product information.
+                        </p>
+
+                        <div class="project-links">
+                            <a href="HTML_Proj/Product_Management/Formative_9.html"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                                Live Preview ↗
+                            </a>
+                        </div>
+
+                        <h4>My Contributions</h4>
+
+                        <ul>
+                            <li>Implemented product creation and display functionality.</li>
+                            <li>Worked with JavaScript arrays and objects.</li>
+                            <li>Implemented update and delete functionality.</li>
+                            <li>Used DOM manipulation to update the interface.</li>
+                        </ul>
+
+                        <h4>Technologies Used</h4>
+
+                        <div class="technology-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!--================================
+            GAME DEVELOPMENT PROJECTS
+        =================================-->
+
+        <section class="project-section game-project-section"
+            data-section="game">
+
+            <div class="project-section-heading">
+
+                <div>
+                    <span class="section-label">02 / GAME DEVELOPMENT</span>
+                    <h2>Games & Interactive Experiences</h2>
+                    <p>Games and creative experiences developed individually and collaboratively.</p>
+                </div>
+
+            </div>
+
+
+            <div class="project-grid">
+
+
+                <!--EMBERBORN-->
+                <article class="project-card game-card"
+                    data-category="game"
+                    data-search="emberborn game itch fantasy">
+
+                    <div class="project-thumbnail emberborn-thumbnail">
+
+                        <img
+                            src="Other_Content/EmberBorn_TitlePage.png"
+                            alt="EmberBorn dragon overlooking a forested mountain valley"
+                        >
+
+                        <span>GAME PROJECT</span>
+
+                    </div>
+
+                    <div class="project-card-content">
+
+                        <span class="project-type game-type">COMPLETED GAME</span>
+
+                        <h3>EmberBorn</h3>
+
+                        <p>
+                            A collaborative game development project.
+                            Explore the finished game on itch.io.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>Game Development</span>
+                            <span>Team Project</span>
+                        </div>
+
+                        <button class="expand-project-button" type="button">
+                            Explore Project <span>↗</span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="project-expanded-content">
+
+                        <h3>About EmberBorn</h3>
+
+                        <p>
+                            Play as Emby, a freshly hatched dragon baby who emerged all 
+                            alone in his cave.
+
+                            Explore different environments and gain new powers and 
+                            abilities as you search for your kin.
+                        </p>
+
+                        <p>
+                            This game was made for in my 4th semester for Computer Science programmer
+                            in Game Development and was made in a little under 4 months.
+                        </p>
+
+
+                        <!-- EMBERBORN GAMEPLAY VIDEO -->
+                        <div class="project-media-large emberborn-media">
+
+                            <iframe
+                                src="https://www.youtube.com/embed/QYVwGwv57mI"
+                                title="Gameplay Video"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+
+                        </div>
+
+
+                        <h4>My Contributions</h4>
+
+                        <p>
+                            This was a group project. The following section
+                            will highlight the specific responsibilities,
+                            systems, and assets I personally worked on.
+                        </p>
+
+                        <ul>
+                            <li>Game Level design for level 1:</li>
+                            <li>Portal Activation from completed puzzle.</li>
+                            <li>Inventory mechanics for Emby.</li>
+                            <li>Inventory User Interface.</li>
+                            <li>Loading Screen between Levels 1, 2 and 3.</li>
+                            <li>Alter puzzles to activate the portals between scenes.</li>                                <li>Interactive items, such as Gems and torches in game.</li>
+                            <li>The change of meshes for Emby when he changes between states.</li>
+                                
+                        </ul>
+
+
+                        <h4>Project Information</h4>
+
+                        <div class="project-info-grid">
+
+                            <div>
+                                <span>Project Status</span>
+                                <strong>Completed</strong>
+                            </div>
+
+                            <div>
+                                <span>Project Type</span>
+                                <strong>Group Project</strong>
+                            </div>
+
+                            <div>
+                                <span>Platform</span>
+                                <strong>itch.io</strong>
+                            </div>
+
+                        </div>
+
+
+                        <h4>Technologies & Tools</h4>
+
+                        <div class="technology-tags">
+                            <span>Unity</span>
+                            <span>C#</span>
+                            <span>Visual Studio Code 2022</span>
+                        </div>
+
+
+                        <div class="project-links">
+
+                            <a href="https://gbng.itch.io/emberborn"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="project-link">
+                                Play EmberBorn ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!--MAIL'S APPRENTICE-->
+                <article class="project-card game-card"
+                    data-category="game"
+                    data-search="mails apprentice game development in progress">
+
+                    <div class="project-thumbnail mails-thumbnail">
+
+                        <img
+                            src="Other_Content/Wizards_ApprenticeTitleIMG.png"
+                            alt="Witch standing in moonlight, titled Wizard's Apprentice"
+                        >
+
+                        <span>GAME PROJECT</span>
+
+                    </div>
+
+                    <div class="project-card-content">
+
+                        <span class="project-type development-type">
+                            IN DEVELOPMENT
+                        </span>
+
+                        <h3>Wizards's Apprentice</h3>
+
+                        <p>
+                            A collaborative game project currently
+                            in development. More details and media coming soon.
+                        </p>
+
+                        <div class="technology-tags">
+                            <span>Game Development</span>
+                            <span>Team Project</span>
+                        </div>
+
+                        <button class="expand-project-button" type="button">
+                            Explore Project <span>↗</span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="project-expanded-content">
+
+                        <h3>About Wizard's Apprentice</h3>
+
+                        <p>
+                            Mail's Apprentice is a collaborative game
+                            development project currently in production.
+                            This page will document the game's development,
+                            gameplay, and the work I contribute to the team.
+                        </p>
+
+
+                        <!--GAME MEDIA-->
+                        <div class="project-media-large mails-media">
+
+                            <span>GAMEPLAY / SCREENSHOTS</span>
+
+                            <p>
+                                Media will be added as development progresses.
+                            </p>
+
+                        </div>
+
+
+                        <h4>My Contributions</h4>
+
+                        <p>
+                            This is a group project. Here I will document
+                            the features, mechanics, assets, and systems
+                            that I am personally responsible for.
+                        </p>
+
+                        <ul>
+                            <li>Level design for the starting forest area.</li>
+                                <ul>
+                                    <li>Environmental Lighting.</li>
+                                    <li>Material applications.</li>
+                                    <li>Foliage and lanscape.</li>
+                                    <li>FireFly VFX.</li>
+                                </ul>
+                            <li>Implemented telekinesis mechanic.</li>
+                                <ul>
+                                    <li>Movable Objects.</li>
+                                    <li>Telekinesis objects VFX.</li>
+                                </ul>
+                            <li></li>
+
+                        </ul>
+
+
+                        <h4>Project Information</h4>
+
+                        <div class="project-info-grid">
+
+                            <div>
+                                <span>Project Status</span>
+                                <strong>In Development</strong>
+                            </div>
+
+                            <div>
+                                <span>Project Type</span>
+                                <strong>Group Project</strong>
+                            </div>
+
+                            <div>
+                                <span>Platform</span>
+                                <strong>To Be Announced</strong>
+                            </div>
+
+                        </div>
+
+
+                        <h4>Technologies & Tools</h4>
+
+                        <div class="technology-tags">
+                            <span>Unreal 5</span>
+                            <span>C++</span>
+                            <span>BluePrints</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </section>
+
+
+    <!--No Search Results-->
+    <div class="no-projects-message" id="no-projects-message">
+        <h3>No Projects Found</h3>
+        <p>Try another search or category.</p>
+    </div>
+
+
+</main>
+
+
+<!--Project Expansion Background-->
+<div class="project-overlay" id="project-overlay"></div>
+    
+</body>
+</html>

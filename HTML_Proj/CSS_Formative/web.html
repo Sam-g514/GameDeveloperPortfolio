@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            margin: 0;
+        }
+        .header{
+            background-color: rgb(15, 15, 130);
+            padding: 2px;
+        }
+        #white{
+            color: white;
+            padding-inline: 10px 30px;
+        }
+        #navy{
+            color:rgb(24, 24, 134)
+        }
+        .button1{
+            background-color: orangered;
+            border-color: orangered;
+            color: white;
+            padding: 5px;
+        }
+        .button2{
+            background-color: navy;
+            color: white;
+            border-style: hidden;
+        }
+
+        .mountain1{
+            text-align: center;
+            background-color: rgb(7, 128, 109);
+            padding: 30px;
+            width: 500px;
+            height: 350px;
+            border-radius: 10px;
+        }
+        .mountain2{
+            text-align: center;
+            background-color: lightskyblue;
+            padding: 15px;
+            font-size: 60px;
+            width: 100px;
+            border-radius: 10px;
+        }
+        .container1{
+            display: flex;
+            justify-content:space-evenly;
+            align-items: center;
+            background-color: rgb(202, 234, 245);
+            padding: 20px;
+            
+        }
+        .container2{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+
+        }
+        .container3{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            
+        }
+        .locations{
+            background-color: rgb(248, 247, 247);
+            padding: 15px;
+            margin: 15px;
+            border-style: outset;
+            text-align: center;
+            width: 250px;
+            height: 250px;
+            border-radius: 10px;
+        }
+
+        .sections{
+            background-color: white;
+            border-style:hidden;
+            padding: 20px;
+            margin: 10px;
+            height: 200px;
+            width: 300px;
+            text-align: center;
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <!--Header web-->
+    <header class="header">
+        <h2 id="white">Explore Canada</h2>
+    </header>
+    <!--cite main-->
+    <main>
+        <!--discover Adventure + Mountain-->
+        <div class="container1">
+            <div>
+                <h1 id="navy"> Discover Your Next Adventure</h1>
+                <p>Explore breathtaking landscapes, beautiful cities and unforgettable experiences across Canada.</p>
+                <button class="button1">Start Exploring</button>
+            </div>
+            <div class="mountain1">
+                <span style="font-size: 200px;">&#128507;</span>
+            </div>
+        </div>
+        <!--Popular destinations-->
+        <div style="background-color: rgb(235, 232, 232); padding: 40px;">
+            <h3 style="text-align: center; padding: 10px; margin: 0px;" id="navy">Popular Destinations</h3>
+
+            <div class="container2">
+                <!--Banff-->
+                <Article class="locations">
+                    <span class="mountain2">&#128507;</span>
+                    <h5 id="navy">Banff</h5>
+                    <p>Discover beautiful mountains, lakes and </br> amazing hicking trails.</p>
+                    <button class="button2">Explore</button>
+                </Article>
+                <!--Vancouver-->
+                <Article class="locations">
+                    <span class="mountain2">&#127754;</span>
+                    <h5 id="navy">Vancouver</h5>
+                    <p>Enjoy the combination of ocean,</br> mountains and city life.</p>
+                    <button class="button2">Explore</button>
+                </Article>
+                <!--Montreal-->
+                <Article class="locations">
+                    <span class="mountain2">&#127753;</span>
+                    <h5 id="navy">Montreal</h5>
+                    <p>Experience cultures, food, festivals and</br> historic neiborhoods</p>
+                    <button class="button2">Explore</button>
+                </Article>
+                <!--Toronto-->
+                <Article class="locations">
+                    <span class="mountain2">&#127750;</span>
+                    <h5 id="navy">Toronto</h5>
+                    <p>Visit Canad'a largest city and discover its</br> diverse attractions</p>
+                    <button class="button2">Explore</button>
+                </Article>
+
+            </div>
+        </div>
+
+        <!--About us and why-->
+        <div style="background-color: rgb(246, 228, 177); padding: 40px;">
+            <h3 id="navy" style="text-align: center; padding: 30px; margin: 0;">Why Travel with Us?</h3>
+            <div class="container3">
+                <!--Amazing Places-->
+                <article class="sections">
+                    <span style="font-size: 80px;">&#127758;</span>
+                    <h5>Amazing Places</h5>
+                    <p>Discover unique and beautiful landscapes.</p>
+                </article>
+                <!--Great Adventures-->
+                <article class="sections">
+                    <span style="font-size: 80px;">&#128336;</span>
+                    <h5>Great Adventures</h5>
+                    <p>Find exciting activities for every type of traveller.</p>
+                </article>
+                <!--Great Memories-->
+                <article class="sections">
+                    <span style="font-size: 80px;">&#128248;</span>
+                    <h5>Great Memories</h5>
+                    <p>create experiences that you will remember for years.</p>
+                </article>
+                <!--Enjoy every moment-->
+                <article class="sections">
+                    <span style="font-size: 80px;">&#128150;</span>
+                    <h5>Enjoy Every Moment</h5>
+                    <p>Take time to relax and enjoy your journey.</p>
+                </article>
+            </div>
+        </div>  
+
+    </main>
+
+    
+</body>
+</html>

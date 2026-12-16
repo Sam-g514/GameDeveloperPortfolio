@@ -1,0 +1,454 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(circle,
+    rgba(255 , 224, 102, 1) 0%,
+    rgba(143, 227, 136, 1) 100%)1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-green);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-yellow);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-cyan);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-cyan);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-green);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-yellow);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-cyan);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1024px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+
+/* ==============================
+   SKILLS PAGE
+============================== */
+
+.skills-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+/* Page Introduction */
+
+.skills-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skills-intro h2 {
+    color: var(--skills-accent);
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.skills-intro p {
+    color: var(--text-muted);
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Category Filters */
+
+.skills-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 50px;
+}
+
+.filter-button {
+    padding: 10px 20px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--panel);
+    color: var(--text);
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.filter-button:hover {
+    border-color: var(--skills-accent);
+    color: var(--skills-accent);
+}
+
+.filter-button.active {
+    background-color: var(--skills-accent);
+    color: var(--background);
+    border-color: var(--skills-accent);
+}
+
+/* Skill Categories */
+
+.skill-category {
+    margin-bottom: 55px;
+}
+
+.category-heading {
+    border-left: 4px solid var(--skills-accent);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+.category-heading h2 {
+    color: var(--skills-accent);
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.category-heading p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* Skill Cards */
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    border-color: var(--skills-accent);
+    transform: translateY(-4px);
+}
+
+.skill-card h3 {
+    color: var(--skills-secondary);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.skill-summary {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 42px;
+    margin-bottom: 15px;
+}
+
+/* Familiarity Label */
+
+.skill-level {
+    display: inline-block;
+    color: var(--skills-accent);
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* Expandable Details */
+
+.skill-details-button {
+    display: block;
+    background: none;
+    border: none;
+    color: var(--skills-secondary);
+    cursor: pointer;
+    font-size: 13px;
+    padding: 5px 0;
+}
+
+.skill-details-button:hover {
+    color: var(--skills-accent);
+}
+
+.skill-details {
+    display: none;
+    border-top: 1px solid var(--border);
+    margin-top: 12px;
+    padding-top: 12px;
+}
+
+.skill-details p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.skill-card.expanded .skill-details {
+    display: block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .skill-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .skills-container {
+        padding: 30px 15px;
+    }
+
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-intro h2 {
+        font-size: 30px;
+    }
+
+    .category-heading h2 {
+        font-size: 21px;
+    }
+
+    .filter-button {
+        padding: 10px 14px;
+    }
+
+}

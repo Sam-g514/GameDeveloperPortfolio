@@ -1,0 +1,501 @@
+/* =========================================================
+   GLOBAL
+   ========================================================= */
+
+   :root {
+
+    /* ========================================
+       GLOBAL COLOURS
+       Used throughout the entire website
+    ======================================== */
+
+    --background: #19182B;
+    --panel: #29253F;
+    --panel-light: #3B3452;
+
+    --text: #F0EAF5;
+    --text-muted: #B8B1C9;
+    --text-highlight: #FFF0D9;
+
+    --border: #514963;
+
+
+    /* ========================================
+       ARCADE ACCENT COLOURS
+       Shared colour palette
+    ======================================== */
+
+    --arcade-pink: #F16B9A;
+    --arcade-orange: #FFA45B;
+    --arcade-purple: #A879FF;
+    --arcade-cyan: #55DDE0;
+    --arcade-yellow: #FFE066;
+    --arcade-green: #8FE388;
+
+
+    /* ========================================
+       HOME PAGE
+    ======================================== */
+
+    --home-accent: var(--arcade-pink);
+    --home-secondary: var(--arcade-purple);
+
+
+    /* ========================================
+       ABOUT PAGE
+    ======================================== */
+
+    --about-accent: var(--arcade-cyan);
+    --about-secondary: var(--arcade-green);
+
+
+    /* ========================================
+       SKILLS PAGE
+    ======================================== */
+
+    --skills-accent: var(--arcade-green);
+    --skills-secondary: var(--arcade-yellow);
+
+
+    /* ========================================
+       PROJECTS PAGE
+    ======================================== */
+
+    --projects-accent: var(--arcade-orange);
+    --projects-secondary: var(--arcade-pink);
+
+
+    /* ========================================
+       GAME PAGE
+    ======================================== */
+
+    --game-accent: var(--arcade-purple);
+    --game-secondary: var(--arcade-cyan);
+
+
+    /* ========================================
+       CONTACT PAGE
+    ======================================== */
+
+    --contact-accent: var(--arcade-cyan);
+    --contact-secondary: var(--arcade-purple);
+
+}
+
+body{
+    background-color: var(--background);
+    color: var(--text);
+
+    padding: 0px;
+    margin: 0px;
+}
+/* =========================================================
+   HEADER
+   ========================================================= */
+.header-display{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 20px 40px;
+
+    background-color: var(--panel);
+
+    border-bottom: 3px solid;
+    border-image: radial-gradient(circle,
+    rgba(168, 121, 255, 1) 0%,
+     rgba( 85, 221, 224, 1) 100%)1;
+
+}
+/*HEADER DESIGN*/
+.header-design{
+    width: 60px;
+    height: 55px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 15px;
+
+    background-color: var(--background);
+
+    border: 2px solid var(--arcade-cyan);
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px rgba(168, 121, 255, 0.2);
+
+    font-family: monospace;
+    font-size: 30px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+.logo-bracket {
+    color: var(--arcade-purple);
+}
+/* Forward Slash */
+.logo-slash {
+    color: var(--arcade-pink);
+}
+/* Logo Hover Effect */
+.header-design:hover {
+
+    border-color: var(--arcade-pink);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+}
+
+/* NAME AND TITLE */
+
+.header-brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-brand h1 {
+    color: var(--arcade-purple);
+    margin: 0;
+}
+
+.header-brand h3 {
+    color: var(--text-muted);
+    margin: 2px 0 0;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+    display: flex;
+    align-items: center;
+
+    gap: 40px;
+    margin-left: auto;
+
+}
+.navbar a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: large;
+
+    padding: 10px 20px;
+    border-left: 3px solid var(--arcade-cyan);
+
+    transition: 0.3s;
+
+}
+.navbar a:hover {
+    color: var(--arcade-pink);
+    background-color: var(--panel-light);
+
+    border-radius: 8px;
+}
+
+/*RESPONSIVE LAYOUT, TABLET & MOBILE*/
+
+@media screen and (max-width: 1024px) {
+
+    .header-display {
+        padding: 15px 20px;
+    }
+
+    .header-brand h1 {
+        font-size: 20px;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+}
+@media screen and (max-width: 768px) {
+
+    .header-display {
+        flex-wrap: wrap;
+        justify-content: center;
+
+        padding: 15px;
+    }
+
+    /* Logo and Name */
+
+    .header-design {
+        width: 45px;
+        height: 45px;
+
+        font-size: 23px;
+    }
+
+    .header-brand h1 {
+        font-size: 19px;
+    }
+
+    .header-brand h3 {
+        font-size: 12px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        width: 100%;
+
+        margin-left: 0;
+        margin-top: 15px;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+}
+/* =========================================================
+CONTACCT PAGE 
+   ========================================================= */
+
+/*main container*/
+   .contact-container{
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/*page Intro*/
+.contact-intro{
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-intro h2 {
+    color: var(--contact-accent);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-intro p {
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   CONTACT CONTENT LAYOUT
+   ========================================================= */
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+
+/* CONTACT INFORMATION AND FORM PANELS */
+
+.contact-information,
+.contact-form-section {
+    background-color: var(--panel);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.08);
+}
+
+
+/* SECTION HEADINGS */
+
+.contact-information h2,
+.contact-form-section h2 {
+    color: var(--contact-accent);
+    font-size: 23px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================================
+   CONTACT INFORMATION CARDS
+   ========================================================= */
+
+.contact-card {
+    background-color: var(--panel-light);
+
+    padding: 18px;
+    margin-bottom: 18px;
+
+    border-left: 4px solid var(--contact-secondary);
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.contact-card:hover {
+    border-left-color: var(--contact-accent);
+
+    transform: translateX(5px);
+
+    box-shadow: 0 0 10px rgba(85, 221, 224, 0.15);
+}
+
+.contact-card h3 {
+    color: var(--contact-accent);
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.contact-card p,
+.contact-card a {
+    color: var(--text-muted);
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    color: var(--contact-secondary);
+}
+
+
+/* =========================================================
+   CONTACT FORM
+   ========================================================= */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: var(--text);
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: var(--background);
+    color: var(--text);
+
+    border: 2px solid var(--border);
+    border-radius: 8px;
+
+    padding: 12px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+
+/* INPUT FOCUS EFFECT */
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--contact-accent);
+
+    box-shadow: 0 0 8px rgba(85, 221, 224, 0.2);
+}
+
+
+/* PLACEHOLDER TEXT */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 0.7;
+}
+
+
+/* MESSAGE TEXT AREA */
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+
+/* =========================================================
+   FORM VALIDATION MESSAGES
+   ========================================================= */
+
+.error-message {
+    color: var(--arcade-pink);
+    font-size: 13px;
+
+    margin-top: 6px;
+}
+
+#form-success {
+    color: var(--arcade-green);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* =========================================================
+   SUBMIT BUTTON
+   ========================================================= */
+
+#submit-button {
+    background-color: var(--contact-secondary);
+    color: var(--background);
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 14px 25px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submit-button:hover {
+    background-color: var(--contact-accent);
+
+    box-shadow: 0 0 12px rgba(85, 221, 224, 0.4);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+    .contact-container {
+        margin: 25px auto;
+        padding: 15px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-information,
+    .contact-form-section {
+        padding: 20px;
+    }
+
+    .contact-intro h2 {
+        font-size: 26px;
+    }
+
+}
