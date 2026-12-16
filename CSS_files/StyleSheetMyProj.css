@@ -803,7 +803,7 @@ body{
     background-color: #000;
 }
 
-.emberborn-media video {
+.emberborn-media iframe {
     width: 100%;
     height: 100%;
     display: block;
